@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 name = "helicopter"
 version = "0.1.0"
 description = "Reverse Pakati for Visual Knowledge Extraction"
-readme = "README.md"
+readme = "../README.md"
 license = {text = "MIT"}
 authors = [
     {name = "Fullscreen Triangle", email = "dev@fullscreen-triangle.com"}

@@ -81,11 +81,11 @@ test-gpu: ## Run GPU-specific tests
 
 docs: ## Build documentation
 	@echo "Building documentation..."
-	cd docs && make html
+	cd ../docs && make html
 
 serve-docs: ## Serve documentation locally
 	@echo "Serving documentation at http://localhost:8080"
-	cd docs/_build/html && python -m http.server 8080
+	cd ../docs/_build/html && python -m http.server 8080
 
 ##@ Building and Packaging
 

@@ -7,7 +7,7 @@ from setuptools import setup, find_packages
 import os
 
 # Read the README file
-with open("README.md", "r", encoding="utf-8") as fh:
+with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "README.md"), "r", encoding="utf-8") as fh:
     long_description = fh.read()
 
 # Read requirements

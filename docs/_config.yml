@@ -65,4 +65,12 @@ exclude:
   - vendor/bundle/
   - vendor/cache/
   - vendor/gems/
-  - vendor/ruby/ 
+  - vendor/ruby/
+  # Moved here from the repository root on 2026-12-06; never part of the published site.
+  - publication/general/
+  - publication/life-sciences/
+  - publication-figures/
+  - scope/
+  - guides/
+  - repository-maintenance/
+  - tools/

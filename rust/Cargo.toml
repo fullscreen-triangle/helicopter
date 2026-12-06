@@ -8,7 +8,7 @@ license = "MIT"
 repository = "https://github.com/fullscreen-triangle/helicopter"
 keywords = ["computer-vision", "consciousness", "gas-molecular", "bmd-validation", "equilibrium"]
 categories = ["computer-vision", "science", "algorithms"]
-readme = "README.md"
+readme = "../README.md"
 
 [dependencies]
 nalgebra = { version = "0.32", features = ["serde-serialize"] }

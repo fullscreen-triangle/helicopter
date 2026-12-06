@@ -238,10 +238,10 @@ public/
 *.rar
 
 # Explicitly exclude ZIP files in specific directories
-lifescience/public/*.zip
-lifescience/public/*.ZIP
-maxwell/publication/**/*.zip
-pixel_maxwell_demon/**/*.zip
+python/lifescience/public/*.zip
+python/lifescience/public/*.ZIP
+python/maxwell/publication/**/*.zip
+python/pixel_maxwell_demon/**/*.zip
 
 # Medical imaging
 *.dcm
@@ -251,8 +251,8 @@ pixel_maxwell_demon/**/*.zip
 # Development
 # ===========
 
-lifescience/results/
-lifescience/public/
+python/lifescience/results/
+python/lifescience/public/
 
 
 # IDE
@@ -424,18 +424,18 @@ experiments/
 *.MKV
 
 # Explicitly exclude GIF and video files in publication directories
-maxwell/publication/**/*.gif
-maxwell/publication/**/*.GIF
-maxwell/publication/**/*.mp4
-maxwell/publication/**/*.MP4
-maxwell/publication/**/*.avi
-maxwell/publication/**/*.mov
-maxwell/publication/**/*.mkv
-pixel_maxwell_demon/**/*.gif
-pixel_maxwell_demon/**/*.GIF
-pixel_maxwell_demon/**/*.mp4
-pixel_maxwell_demon/**/*.avi
-pixel_maxwell_demon/**/*.mov
+python/maxwell/publication/**/*.gif
+python/maxwell/publication/**/*.GIF
+python/maxwell/publication/**/*.mp4
+python/maxwell/publication/**/*.MP4
+python/maxwell/publication/**/*.avi
+python/maxwell/publication/**/*.mov
+python/maxwell/publication/**/*.mkv
+python/pixel_maxwell_demon/**/*.gif
+python/pixel_maxwell_demon/**/*.GIF
+python/pixel_maxwell_demon/**/*.mp4
+python/pixel_maxwell_demon/**/*.avi
+python/pixel_maxwell_demon/**/*.mov
 
 # Large image files (exclude generated validation images)
 *validation*.png
@@ -464,16 +464,16 @@ pixel_maxwell_demon/**/*.mov
 *.ps
 
 # Lunar surface paper outputs
-pixel_maxwell_demon/docs/lunar-surface/*.pdf
-pixel_maxwell_demon/docs/lunar-surface/*.aux
-pixel_maxwell_demon/docs/lunar-surface/*.bbl
-pixel_maxwell_demon/docs/lunar-surface/*.blg
-pixel_maxwell_demon/docs/lunar-surface/*.log
-pixel_maxwell_demon/docs/lunar-surface/*.out
-pixel_maxwell_demon/docs/lunar-surface/*.toc
-pixel_maxwell_demon/docs/lunar-surface/*.synctex.gz
-pixel_maxwell_demon/docs/lunar-surface/fix_symbols.py
-pixel_maxwell_demon/docs/lunar-surface/lunar-surface-submission.zip
+python/pixel_maxwell_demon/docs/lunar-surface/*.pdf
+python/pixel_maxwell_demon/docs/lunar-surface/*.aux
+python/pixel_maxwell_demon/docs/lunar-surface/*.bbl
+python/pixel_maxwell_demon/docs/lunar-surface/*.blg
+python/pixel_maxwell_demon/docs/lunar-surface/*.log
+python/pixel_maxwell_demon/docs/lunar-surface/*.out
+python/pixel_maxwell_demon/docs/lunar-surface/*.toc
+python/pixel_maxwell_demon/docs/lunar-surface/*.synctex.gz
+python/pixel_maxwell_demon/docs/lunar-surface/fix_symbols.py
+python/pixel_maxwell_demon/docs/lunar-surface/lunar-surface-submission.zip
 
 # ArXiv submission files
 *-arxiv.pdf
@@ -488,85 +488,96 @@ pixel_maxwell_demon/docs/lunar-surface/lunar-surface-submission.zip
 
 # Exception: keep small documentation PNGs in docs (but not validation results)
 !**/docs/**/*.png
-pixel_maxwell_demon/lunar_paper_validation/**/*.png
-pixel_maxwell_demon/docs/lunar-surface/figures/*.png
+python/pixel_maxwell_demon/lunar_paper_validation/**/*.png
+python/pixel_maxwell_demon/docs/lunar-surface/figures/*.png
 
 # Hammerhead (Next.js website)
 # ============================
 node_modules/
 .next/
-hammerhead/node_modules/
-hammerhead/.next/
+typescript/hammerhead/node_modules/
+typescript/hammerhead/.next/
 
 # Allow hammerhead public assets (override global exclusions)
-!hammerhead/public/
-!hammerhead/public/**
-!hammerhead/public/**/*.png
-!hammerhead/public/**/*.svg
-!hammerhead/public/**/*.ico
-!hammerhead/public/**/*.glb
-!hammerhead/public/**/*.json
-!hammerhead/public/**/*.css
-!hammerhead/public/**/*.eot
-!hammerhead/public/**/*.ttf
-!hammerhead/public/**/*.woff
-!hammerhead/public/**/*.woff2
+!typescript/hammerhead/public/
+!typescript/hammerhead/public/**
+!typescript/hammerhead/public/**/*.png
+!typescript/hammerhead/public/**/*.svg
+!typescript/hammerhead/public/**/*.ico
+!typescript/hammerhead/public/**/*.glb
+!typescript/hammerhead/public/**/*.json
+!typescript/hammerhead/public/**/*.css
+!typescript/hammerhead/public/**/*.eot
+!typescript/hammerhead/public/**/*.ttf
+!typescript/hammerhead/public/**/*.woff
+!typescript/hammerhead/public/**/*.woff2
 
 # Allow hammerhead JSON config files
-!hammerhead/package.json
-!hammerhead/package-lock.json
-!hammerhead/vercel.json
-!hammerhead/.eslintrc.json
+!typescript/hammerhead/package.json
+!typescript/hammerhead/package-lock.json
+!typescript/hammerhead/vercel.json
+!typescript/hammerhead/.eslintrc.json
 
 # Allow hammerhead source SVGs
-!hammerhead/src/**/*.svg
+!typescript/hammerhead/src/**/*.svg
 
 # Allow hammerhead styles
-!hammerhead/styles/**/*.css
+!typescript/hammerhead/styles/**/*.css
 
 # Hieronymus (Next.js observation platform)
 # ==========================================
-hieronymus/node_modules/
-hieronymus/.next/
+typescript/hieronymus/node_modules/
+typescript/hieronymus/.next/
 
 # Allow hieronymus JSON config files
-!hieronymus/package.json
-!hieronymus/package-lock.json
-!hieronymus/tsconfig.json
-!hieronymus/vercel.json
-!hieronymus/.eslintrc.json
-!hieronymus/next.config.mjs
+!typescript/hieronymus/package.json
+!typescript/hieronymus/package-lock.json
+!typescript/hieronymus/tsconfig.json
+!typescript/hieronymus/vercel.json
+!typescript/hieronymus/.eslintrc.json
+!typescript/hieronymus/next.config.mjs
 
 # Allow hieronymus public assets
-!hieronymus/public/
-!hieronymus/public/**
-!hieronymus/public/**/*.png
-!hieronymus/public/**/*.svg
-!hieronymus/public/**/*.ico
-!hieronymus/public/**/*.glb
-!hieronymus/public/**/*.json
-!hieronymus/public/**/*.css
-!hieronymus/public/**/*.woff
-!hieronymus/public/**/*.woff2
+!typescript/hieronymus/public/
+!typescript/hieronymus/public/**
+!typescript/hieronymus/public/**/*.png
+!typescript/hieronymus/public/**/*.svg
+!typescript/hieronymus/public/**/*.ico
+!typescript/hieronymus/public/**/*.glb
+!typescript/hieronymus/public/**/*.json
+!typescript/hieronymus/public/**/*.css
+!typescript/hieronymus/public/**/*.woff
+!typescript/hieronymus/public/**/*.woff2
 
 # Allow hieronymus source files
-!hieronymus/src/**/*.json
-!hieronymus/src/**/*.svg
-!hieronymus/src/**/*.css
-!hieronymus/src/**/*.ts
-!hieronymus/src/**/*.tsx
-!hieronymus/src/**/*.js
-!hieronymus/src/**/*.jsx
-!hieronymus/src/**/*.glsl
-!hieronymus/src/data/
-!hieronymus/src/data/**
+!typescript/hieronymus/src/**/*.json
+!typescript/hieronymus/src/**/*.svg
+!typescript/hieronymus/src/**/*.css
+!typescript/hieronymus/src/**/*.ts
+!typescript/hieronymus/src/**/*.tsx
+!typescript/hieronymus/src/**/*.js
+!typescript/hieronymus/src/**/*.jsx
+!typescript/hieronymus/src/**/*.glsl
+!typescript/hieronymus/src/data/
+!typescript/hieronymus/src/data/**
 
 # Allow hieronymus validation results (JSON/CSV in publications)
-!hieronymus/publications/**/results/*.json
-!hieronymus/publications/**/results/*.csv
+!typescript/hieronymus/publications/**/results/*.json
+!typescript/hieronymus/publications/**/results/*.csv
 
 # Exclude large dataset files (>100MB) that exceed GitHub limits
-hieronymus/public/datasets/**/*.tif
-hieronymus/public/datasets/**/*.tiff
-hieronymus/public/datasets/**/*.ome.tif
+typescript/hieronymus/public/datasets/**/*.tif
+typescript/hieronymus/public/datasets/**/*.tiff
+typescript/hieronymus/public/datasets/**/*.ome.tif
 .hieronymus/publicpublic/datasets/3500001004_100X_20170623_5-Scene-1-P24-E06.ome.tiff
+
+# Toolbelt caches (purpose, spraypaint, wind tunnel). The lens is a reviewed decision; keep it.
+.purpose/*
+!.purpose/lens.toml
+.spraypaint/*
+!.spraypaint/scenes.toml
+.wt/
+
+# Independent module, hosted on the University of Greifswald Gitea (its own git repository)
+/singlePixelImage/
+/python/singlePixelImage/
